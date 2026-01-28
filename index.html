@@ -1,0 +1,416 @@
+<!-- โครงสร้าง HTML พื้นฐาน -->
+<!doctype html>
+<!-- เป็นการบอกเบราว์เซอร์ห้รู้ว่าเป็น HTML5 -->
+<html lang="th" dir="ltr">
+  <!-- เป็นการบอกว่าเพจเป็นภาษาไทยและอ่านจากซ้ายไปขวา -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- การเข้ารหัส -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- กำหนดขนาของเว็บไซต์ -->
+    <title>ชื่อเพจ</title>
+    <!-- ชื่อเพจ จะอยู่บริเวณหัวของแท็บ -->
+  </head>
+  <body>
+    <h1 style="text-align: center">HyperText Markup Language</h1>
+
+    <!-- ความแตกต่างระหว่าง Element - Tags -->
+    <h2>HTML Element และ Tags</h2>
+    <h3>ความแตกต่างระหว่าง Element และ Tag</h3>
+    <ul>
+      <li>Tag = เครื่องหมายที่ใช้เขียนโปรแกรม</li>
+      <li>Element = Tag + เนื้อหา + ความหมาย</li>
+    </ul>
+
+    <!-- ประเภทของ Tag -->
+    <h3>ประเภทของ Tags</h3>
+    <ul>
+      <li>
+        Paired Tags :
+        <ul>
+          <li>มี tag เปิด และ tag ปิด</li>
+          <li>เนื้อหาอยู่ระหว่างกลาง</li>
+        </ul>
+      </li>
+      <li>
+        Self-closing :
+        <ul>
+          <li>ไม่มี tag ปิด</li>
+          <li>เกี่ยวข้องกับ attributes</li>
+        </ul>
+      </li>
+    </ul>
+    <hr />
+
+    <div id="section2"></div>
+    <!-- ทำไว้เพื่อให้ในส่วนของ Fagment มาในส่วนนี้ -->
+    <h2>Text Elements</h2>
+    <p>
+      Text Elements คือ tag ที่ใช้ในการจัดรูปแบบและกำหนดความหมายให้กับข้อความ
+    </p>
+    <h3>Headings (หัวข้อ)</h3>
+    <p>
+      Headings ใช้สำหรับกำหนดลำดับชั้นของเนื้อหา มี 6 ระดับ (h1 - h6) โดยที่ h1
+      เป็นหัวข้อหลัก :
+    </p>
+    <br />
+    <div>
+      h1 :
+      <h1>หัวข้อระดับ 1</h1>
+    </div>
+    <div>
+      h2 :
+      <h2>หัวข้อระดับ 2</h2>
+    </div>
+    <div>
+      h3 :
+      <h3>หัวข้อระดับ 3</h3>
+    </div>
+    <div>
+      h4 :
+      <h4>หัวข้อระดับ 4</h4>
+    </div>
+    <div>
+      h5 :
+      <h5>หัวข้อระดับ 5</h5>
+    </div>
+    <div>
+      h6 :
+      <h6>หัวข้อระดับ 6</h6>
+    </div>
+    <br />
+    <!-- เว้น 1 บรรทัด -->
+    <p>สำคัญ: ใช้ h1 เพียง 1 อันต่อหน้า สำหรับ SEO และ Accessibility</p>
+    <p>เคล็ดลับ: ลำดับการใช้ h tags ควรใช้เป็นลำดับชั้น ไม่ควรข้าม</p>
+    <br />
+
+    <h3>Paragraph (ย่อหน้า)</h3>
+    <p>
+      Tag นี้ ใช้สำหรับกำหนดย่อหน้า
+      โดยเบราว์เซอร์จะเพิ่มพื้นที่ว่างก่อน-หลังโดยอัตโนมัติ
+    </p>
+    <br />
+    <p>นี่คือย่อหน้าแรก</p>
+    <p>นี่คือย่อหน้าสอง</p>
+    <br />
+
+    <h3>Text Formatting (จัดรูปแบบข้อความ)</h3>
+    <p>
+      มีหลายวิธีในการจัดรูปแบบข้อความ แต่สำคัญสุดคือการเลือกใช้ tag
+      ที่ถูกต้องตามความหมาย
+    </p>
+    <br />
+    <b>ข้อความตัวหนา</b>
+    <!-- Visual only (ไม่มีความหมาย semantic) -->
+    <br />
+    <strong>ข้อความสำคัญ</strong>
+    <!-- Semantic (สำหรับซอฟต์แวร์ที่ช่วยในการเข้าถึง) -->
+    <br />
+    <i>ข้อความเอียง</i>
+    <!-- Visual only -->
+    <br />
+    <em>ข้อความที่เน้น</em>
+    <!-- Semantic (เน้น เพื่อดึงดูดความสนใจจากผู้ชม) -->
+    <br />
+    <del>ข้อความที่ถูกลบ</del>
+    <!-- โดนขีดค่า -->
+    <br />
+    <ins>เพิ่มเข้ามา</ins>
+    <!-- มีเส้นบรรทัดอยู่ข้างล่าง -->
+    <br />
+    <mark>ไฮไลท์</mark>
+    <br />
+    <small>ข้อความขนาดเล็ก</small>
+    <br />
+    <sub>ตัวห้อย</sub>
+    <ins>ตัวอย่างให้เห็นภาพ</ins>
+    <sup>ตัวยก</sup>
+    <br />
+    <p>
+      ดีที่สุดคือ: ใช้ strong และ em แทนการใช้ b และ i เพราะมี semantic meaning
+    </p>
+    <hr />
+
+    <h2>Link Elements</h2>
+    <p>Links ใช้สำหรับนำทางระหว่างหน้า ไฟล์ หรือ resources อื่นๆ</p>
+    <h3>Basic Links (ลิงค์พื้นฐาน)</h3>
+    <a href="https://informatics.buu.ac.th">ลิงค์พื้นฐาน</a> <br />
+    <!-- ลิงค์ไปยัง URL ภาายนอก -->
+    <a href="about.html">เกี่ยวกับเรา</a> <br />
+    <!-- ลิงค์ไปยังไฟล์ภายในเว็บไซต์ -->
+    <a href="#section2">ไปยังส่วนที่ 2</a> <br />
+    <!-- ลิงค์ไปยัง anchor (ID ในหน้าเดียวกัน) -->
+    <a href="https://informatics.buu.ac.th" target="_blank">เปิดในแท็บใหม่</a>
+    <br />
+
+    <h3>Special Links (ลิงค์พิเศษ)</h3>
+    <a href="mailto: example@gmail.com">ส่ง Email</a> <br />
+    <a href="tel:+66000000000">โทรสาย</a> <br />
+    <hr />
+
+    <h2>Image Elements</h2>
+    <p>
+      Images ใช้สำหรับแสดงรูปภาพในหน้าเว็บ tag '<'img'>' เป็น void element
+      (ไม่มี close tag)
+    </p>
+    <h3>Basic Image (รูปพื้นฐาน)</h3>
+    <img src="img/cat.jpg" alt="cat" />
+    <!-- ใหญ่เท่าขนาดจริงของรูป -->
+    <p>src: เส้นทางไปยังไฟล์รูปภาพ</p>
+    <p>alt: คำอธิบายรูปภาพสำหรับ Accessibility และ SEO</p>
+    <h3>Image with Size (รูปกับขนาด)</h3>
+    <img src="img/cat.jpg" alt="cat" width="50px" height="50px" />
+    <!-- หากไม่อยากให้รูปยืด ให้เลือกตั้งค่าอย่างใดอย่างหนึ่งเพื่อไม่ให้รูปเสียคุณภาพ -->
+    <hr />
+
+    <h2>List Elements</h2>
+    <p>Lists ใช้สำหรับแสดงข้อมูลในรูปแบบรายการ มี 3 ประเภท ดังนี้</p>
+    <h3>Unordered List (รายการไม่มีลำดับ)</h3>
+    <p>ใช้ ul กับ li เมื่อลำดับไม่สำคัญ:</p>
+    <ul>
+      <li>รายการที่ 1</li>
+      <li>รายการที่ 2</li>
+      <li>รายการที่ 3</li>
+    </ul>
+
+    <h3>Ordered List (รายการมีลำดับ)</h3>
+    <p>ใช้ ol เมื่อลำดับมีความสำคัญ</p>
+    <ol>
+      <li>ขั้นตอนแรก</li>
+      <li>ขั้นตอนที่สอง</li>
+      <li>ขั้นตอนที่สาม</li>
+    </ol>
+
+    <h3>Nested List (รายการซ้อน)</h3>
+    <ul>
+      <li>หมวดหมู่ 1</li>
+      <ul>
+        <li>หมวดย่อย 1.1</li>
+        <li>หมวดย่อย 1.2</li>
+      </ul>
+      <li>หมวดหมู่ 2</li>
+    </ul>
+
+    <h3>Description List (รายการอธิบาย)</h3>
+    <dl>
+      <dt>HTML</dt>
+      <dd>ภาษามาร์กอัป - โครงสร้างของเว็บ</dd>
+
+      <dt>CSS</dt>
+      <dd>แบบฟอร์มและการออกแบบ - ลักษระของเว็บ</dd>
+    </dl>
+    <!-- จะมีการย่อหน้าข้อความในส่วนของเนื้อหาให้โดยอัตโนมัติ -->
+    <hr />
+
+    <h2>Table Elements</h2>
+    <p>
+      Tables ใช้สำหรับแสดงข้อมูลแบบตารางโดยใช้ row(แถว) และ columns(คอลัมน์)
+    </p>
+    <h3>Basic Table (ตารางพื้นฐาน)</h3>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ชื่อ</th>
+          <th>นามสกุล</th>
+          <th>เมือง</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>สมชาย</td>
+          <td>25</td>
+          <td>กรุงเทพ</td>
+        </tr>
+        <tr>
+          <td>วิจิตรา</td>
+          <td>23</td>
+          <td>เชียงใหม่</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">รวามทั้งหมด 2 คน</td>
+        </tr>
+      </tfoot>
+    </table>
+    <h3>Table Structure (โครงสร้างตาราง)</h3>
+    <ul>
+      <li><strong>thead: </strong> - ส่วนหัวของตาราง (แถวหัวเรื่อง)</li>
+      <li><strong>tbody: </strong> - เนื้อหาหลักของตาราง</li>
+      <li><strong>tfoot: </strong> - ส่วนท้ายของตาราง (เช่น รวม)</li>
+      <li><strong>tr: </strong> - แถว</li>
+      <li><strong>th: </strong> - เซลล์หัวเรื่อง</li>
+      <li><strong>td: </strong> - เซลล์ข้อมูล</li>
+    </ul>
+    <hr />
+
+    <h2>Form Elements</h2>
+    <p>Forms ใช้สำหรับรวบรวมข้อมูลจากผู้ใช้เช่น ชื่อ อีเมล ข้อความ</p>
+    <h3>Basic Form (ฟอร์มพื้นฐาน)</h3>
+
+    <form action="" method="POST">
+      <label for="username">ชื่อผู้ใช้: </label>
+      <input type="text" id="username" name="username" required />
+      <br />
+
+      <label for="email">อีเมล: </label>
+      <input type="email" id="email" name="email" required />
+      <br />
+
+      <lable for="message">ข้อความ: </lable>
+      <textarea id="message" name="message"></textarea>
+      <br />
+
+      <input type="submit" value="ส่งข้อมูล" />
+    </form>
+
+    <h3>Form Attributes (คุณลักษณะของฟอร์ม)</h3>
+    <ul>
+      <li><strong>action: </strong> - URL ที่ฟอร์มจะส่งข้อมูลไป</li>
+      <li><strong>method: </strong> - วิธีการส่ง (GET หรือ POST)</li>
+      <!-- GET เวลาส่งข้อมุลไปจะเห็นหมด - POST ส่งข้อมูลลไปมีความปลอดภัยเพราะไม่เห็น-->
+      <li><strong>name: </strong> - ชื่อของ input (ส่วนข้อมูล)</li>
+      <li><strong>id: </strong> - สำหรับ JavaScript และ label</li>
+      <li><strong>required: </strong> - ทำให้ input บังคับต้องกรอก</li>
+    </ul>
+
+    <h3>Input Types (ประเภทของ input)</h3>
+    <input type="text" /> <br />
+    <!-- ข้อความปกติ -->
+    <input type="email" /> <br />
+    <!-- อีเมล มีการเช็คให้ว่าอีเมลที่ให้ใส่ไปนั้นถูกต้องหรือไม่ -->
+    <input type="password" /> <br />
+    <!-- รหัสผ่าน ซ่อนข้อความ -->
+    <input type="number" /> <br />
+    <!-- รับตัวเลข -->
+    <input type="date" /> <br />
+    <!-- วันที่ -->
+    <input type="checkbox" /> <br />
+    <!-- กล่องเลือก -->
+    <input type="radio" /> <br />
+    <!-- ปุ่มวงกลมที่เลือกได้เพียงครั้งเดียวเท่านั้น -->
+    <textarea></textarea><br />
+    <!-- พื้นที่ข้อความหลายบรรทัด -->
+    <select>
+      <option>name</option>
+    </select>
+    <!-- เลื่อนลงเพื่อเลือกช้อยส์ -->
+    <hr />
+
+    <h2>Semantic Element</h2>
+    <p>
+      Semantic HTML ใช้ tags ที่บ่งบอกความหมายที่ชัดเจน ทำให้ search engines และ
+      screen readers เข้าใจเนื้อหาได้ดีขึ้น
+    </p>
+    <h3>Document Structure Tags (Tags โครงสร้างเอกสาาร)</h3>
+    <header></header>
+    <!-- ส่วนหัว ไว้สำหรับโลโก้ และเมนู -->
+    <nav></nav>
+    <!-- เมนูนำทาง -->
+    <main></main>
+    <!-- เนื้อหาหลักของหน้า (ต้องมี 1 เดียวเท่านั้น) -->
+    <article></article>
+    <!-- บทความ -->
+    <section></section>
+    <!-- แต่ล่ะส่วนของหน้า -->
+    <aside></aside>
+    <!-- content ที่นอกเหนือจาก main -->
+    <footer></footer>
+    <!-- ส่วนท้าย -->
+
+    <h3>Content Grouping (การจัดเนื้อหา)</h3>
+    <figure>
+      <img
+        src="img/cat.jpg"
+        alt="cat"
+        width="500px"
+        style="text-align: center"
+      />
+      <figcaption>รูปที่ 1 : แมวน้อยใส่แว่นตา</figcaption>
+    </figure>
+
+    <blockquote>
+      <p>นี้คืออ้างอิงจากแหล่งอื่น</p>
+      <footer>- ชื่อผู้เขียน</footer>
+    </blockquote>
+
+    <address>
+      ติดต่อ: info@example.com<br />
+      123 ถนน ตำบล อำเภอ
+    </address>
+
+    <h3>Text Level Semantic Elements (Elements ระดับข้อความ)</h3>
+    <time datetime="2026-1-1">1 มกราคม 2026</time> <br />
+    <!-- เป็นการกำหนดไว้เผื่อใช้ -->
+    <mark>ข้อความที่ไฮไลท์</mark><br />
+    <code>cout << "Hello"</code><br />
+    <kdb>Ctrl</kdb> + <kdb>C</kdb><br />
+    <samp>Program output</samp>
+    <h2>Meta Tags และ Document Head</h2>
+    <p>
+      Meta tags ให้ข้อมูลเกี่ยวกับเอกสาร HTML ต่อเบราว์เซอร์และ search engines
+    </p>
+
+    <h3>Essential Meta Tags (Meta tags สำคัญ)</h3>
+    <head>
+      <meta charset="UTF-8" />
+      <!-- การเข้ารหัสเพื่อความปลอดภัย -->
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <!-- กำหนดขนาของเว็บไซต์ -->
+
+      <!-- SEO -->
+      <meta name="Description" content="ตัวอย่างการอธิบายเพจสั้นๆ" />
+      <meta name="keywords" content="keyword1, keyword2, keyword3" />
+      <meta name="author" content="ชื่อผู้เขียน" />
+
+      <!-- Open Graph -->
+      <meta property="og:title" content="ชื่อเพจ" />
+      <meta property="og:Description" content="คำอธิบาย" />
+      <meta property="og:image" content="img/cat.jpg" />
+
+      <!-- Stylesheets & Icon -->
+      <link rel="icon" href="favicon.ico" />
+      <link rel="stylesheet" href="style.css" />
+
+      <!-- title -->
+      <title>ชื่อเพจ - เว็บไซต์</title>
+
+      <h2>Attributes (คุณลักษณะ)</h2>
+      <p>Attributes ให้ข้อมูลเพิ่มเติมแก่ HTML Element</p>
+      <h3>Common Attributes (Attributes ทั่วไป)</h3>
+
+      <!-- id : ให้ id ไปยังองค์ประกอบ (ใช้ได้เพียงครั้งเดียวเท่านั้น)-->
+      <h1 id="main-title">ชื่อเรื่อง</h1>
+
+      <!-- class : ให้ class สำหรับ styling (สามารถใช้ได้หลายครั้ง)-->
+      <p class="intro highlight important">ย่อหน้า</p>
+
+      <!-- style : inline CSS (หลีกเลี่ยงถ้าสามารถ) -->
+      <p style="color: blue; font-size: 16px">ข้อความสีน้ำเงิน</p>
+
+      <!-- title : tooltip (แสดงเมื่อเอาเมาส์ไปชี้) -->
+      <p title="ดูข้อมูลเพิ่มเติม">วางเมาส์เพื่อดูข้อมูล</p>
+
+      <!-- เก้บข้อมูลสำหรับ JavaSript -->
+      <div data-prroduct-id="123" data-category="electronics">สินค้า</div>
+
+      <!-- ปิดใช้งาน Element -->
+      <input type="submit" value="ส่งข้อมูล" disabled />
+
+      <!-- ซ่อน Element -->
+      <p hidden>ข้อความซ่อน</p>
+
+      <h3>Global Attributes (Attributes ทั่วไปทั้งหมด)</h3>
+      <ul>
+        <li><strong>id</strong> - ประหยัด Element</li>
+        <li><strong>class</strong> - จัดกลุ่ม Elsments สำหรับ styling</li>
+        <li><strong>style</strong> - inline CSS</li>
+        <li><strong>title</strong> - tooltip text</li>
+        <li><strong>lang</strong> - ภาษาของ element</li>
+        <li><strong>dir</strong> - ทิศทาง</li>
+        <li><strong>contenteditable</strong> - ให้แก้ไขได้</li>
+        <li><strong>tabindex</strong> - ลำดับ tab</li>
+      </ul>
+    </head>
+  </body>
+</html>
